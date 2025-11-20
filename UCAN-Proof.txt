@@ -1,0 +1,19 @@
+**Proof Submission – UCAN Expert 🔐**
+
+Hello Storacha Team,
+
+I have completed the UCAN Expert task by researching and writing a detailed explanation of how UCANs work in Storacha, and creating a flow diagram.
+
+**What I submitted:**
+1. A blog / social post explaining UCANs in Storacha
+2. An ASCII-style / logical flow diagram showing UCAN issuance → agent usage → delegation
+3. Tags for Storacha: @storachanetwork (on X / Twitter)
+
+**Key References:**
+- UCAN Working Group: https://github.com/ucan-wg  
+- Storacha Docs: https://docs.storacha.network/
+
+Thank you for considering my contribution for the UCAN Expert Allowlist.
+
+Best regards,  
+Muhammad Wasim

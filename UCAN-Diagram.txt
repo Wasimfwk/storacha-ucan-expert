@@ -1,0 +1,17 @@
++----------------+       +----------------+         +-------------+
+| Space Owner DID|       | Agent / User DID|        | Storacha API |
++----------------+       +----------------+         +-------------+
+        |                         |                          |
+        |   1. Issue UCAN with     |                          |
+        |      specific abilities  |                          |
+        |------------------------>|                          |
+        |                         | 2. UCAN received & used   |
+        |                         |------------------------->|
+        |                         |                          |
+        |                         | 3. Agent calls upload or  |
+        |                         |    list using the UCAN     |
+        |                         |<-------------------------|
+        |                         |                          |
+        |                         | 4. (Optional) Re‑delegate  |
+        |                         |    limited UCAN to others |
+        |                         |------------------------->|
